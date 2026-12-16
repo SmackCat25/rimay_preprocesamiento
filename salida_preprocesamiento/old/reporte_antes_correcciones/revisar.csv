@@ -1,0 +1,23 @@
+id,clave_par,bloque,revisar,text_quy,audio_quy_origen,audio_spa_origen
+ak-00029,CLI-0347,B02,saturacion_leve_quy,¿Anchatachu hump'inki?,audios-qy\CLI-0347q.wav,audios-es\CLI-0347e.wav
+ak-00037,CLI-0503,B02,saturacion_leve_spa,"¿Imaynam hisp'ayniyki lloqsimun? ¿Ñañuchu, rakhuchu utaq kaqllapunichu?",audios-qy\CLI-0503q.wav,audios-es\CLI-0503e.wav
+ak-00059,CLI-1018,B02,velocidad_atipica_spa,"Arí, sapa ratun hisp'aq rini.",audios-qy\CLI-1018q.wav,audios-es\CLI-1018e.wav
+ak-00072,CLI-1456,B02,duracion_quy_vs_spa_atipica,¿Hayk'aqmi qhepa kaq yawar oqariyniyki karan?,audios-qy\CLI-1456q.wav,audios-es\CLI-1456e.wav
+ak-00076,CLI-1938,B02,saturacion_leve_quy,"Arí, ch'aran p'achayuqmi illarini.",audios-qy\CLI-1938q.wav,audios-es\CLI-1938e.wav
+ak-00081,CLI-1944,B02,saturacion_leve_quy,"Manan, yaqapas manan yarqawanchu.",audios-qy\CLI-1944q.wav,audios-es\CLI-1944e.wav
+ak-00083,CLI-1946,B02,duracion_quy_vs_spa_atipica,"Manan, q'echashanin.",audios-qy\CLI-1946q.wav,audios-es\CLI-1946e.wav
+ak-00098,GEN-0013,B02,saturacion_leve_quy,Hoq boa mach'aqway elefanteta mikhurapushasqanta qhawachiran.,audios-qy\GEN-0013q.wav,audios-es\GEN-0013e.wav
+ak-00103,GEN-0035,B02,saturacion_leve_quy,Khunpayta yuyarispa llakikuni.,audios-qy\GEN-0035q.wav,audios-es\GEN-0035e.wav
+ak-00105,GEN-0036,B01,duracion_quy_vs_spa_atipica,Sumaq wayki qanqa Kusita allinta,audios-qy\GEN-0036q.wav,audios-es\GEN-0036e.wav
+ak-00110,GEN-0043,B01,velocidad_atipica_spa,¿Sichus alqoqunas mijuraron wallpata? Paq'tataq!,audios-qy\GEN-0043q.wav,audios-es\GEN-0043e.wav
+ak-00113,GEN-0048V2,B01,saturacion_leve_spa,Pawaylla jorkuna chaita,audios-qy\GEN-0048qv2.wav,audios-es\GEN-0048ev2.wav
+ak-00115,GEN-0050,B02,saturacion_leve_quy,Teqsi muyuqa ancha huch'uymi.,audios-qy\GEN-0050q.wav,audios-es\GEN-0050e.wav
+ak-00119,GEN-0061,B02,saturacion_leve_quy,¿Imapaqmi kiskakuna allin?,audios-qy\GEN-0061q.wav,audios-es\GEN-0061e.wav
+ak-00126,GEN-0080,B01,duracion_quy_vs_spa_atipica,"Apamuyta munarqani, chaymanta manan atinichu hashka rimacushcaiqui",audios-qy\GEN-0080q.wav,audios-es\GEN-0080e.wav
+ak-00135,GEN-0104,B02,saturacion_leve_quy,Manan imapaqpas valinchu.,audios-qy\GEN-0104q.wav,audios-es\GEN-0104e.wav
+ak-00151,GEN-0130,B01,saturacion_leve_quy,Unata munashani cha'akichik,audios-qy\GEN-0130q.wav,audios-es\GEN-0130e.wav
+ak-00152,GEN-0133,B02,duracion_quy_vs_spa_atipica,¿Imatan khunan p'unchay mikhuranki?,audios-qy\GEN-0133q.wav,audios-es\GEN-0133e.wav
+ak-00175,GEN-0170,B02,duracion_quy_vs_spa_atipica,Khunan p'unchayqa manan yachay wasipi clases kanchu.,audios-qy\GEN-0170q.wav,audios-es\GEN-0170e.wav
+ak-00203,GEN-0210,B02,saturacion_leve_spa,Llapanchis takisunchis.,audios-qy\GEN-0210q.wav,audios-es\GEN-0210e.wav
+ak-00265,GEN-0946D,B01,duracion_quy_vs_spa_atipica,Noqaq munami tiayta mayuoq …,audios-qy\GEN-0946qD.wav,audios-es\GEN-0946eD.wav
+ak-00276,GEN-1000,B02,saturacion_leve_quy,"Paqarin paraqtinqa, manan feriaman risunchischu.",audios-qy\GEN-1000q.wav,audios-es\GEN-1000e.wav

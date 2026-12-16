@@ -1,0 +1,40 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text_quy": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "audio_quy": {
+      "sampling_rate": 16000,
+      "_type": "Audio"
+    },
+    "text_spa": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "audio_spa": {
+      "sampling_rate": 16000,
+      "_type": "Audio"
+    },
+    "speaker_quy": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "speaker_spa": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
